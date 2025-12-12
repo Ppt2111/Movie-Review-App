@@ -1,0 +1,38 @@
+name: film_review_app
+description: A new Flutter project for reviewing films.
+
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  provider: ^6.0.5
+  go_router: ^10.0.0
+  http: ^1.2.0
+  shared_preferences: ^2.2.2
+  # For star rating UI
+  flutter_rating_bar: ^4.0.1
+  flutter_local_notifications: ^17.0.0
+  permission_handler: ^11.0.0
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/app_icon.png"
